@@ -1,0 +1,6 @@
+{
+  "name": "acme-web",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {"flatmap-stream": "0.1.1"}
+}
